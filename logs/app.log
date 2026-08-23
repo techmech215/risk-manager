@@ -39,3 +39,7 @@
 2026-08-23 18:14:46 - INFO - [auth.py:114] - Issuing session tokens for user ID: 1
 2026-08-23 18:19:33 - INFO - [auth.py:98] - OTP verification attempt for mobile: 9860699468
 2026-08-23 18:19:33 - INFO - [auth.py:114] - Issuing session tokens for user ID: 1
+2026-08-23 18:29:08 - INFO - [auth.py:75] - OTP request initiated for mobile: 9860699468
+2026-08-23 18:29:08 - INFO - [auth.py:82] - Existing user found for mobile: 9860699468
+2026-08-23 18:29:33 - INFO - [auth.py:98] - OTP verification attempt for mobile: 9860699468
+2026-08-23 18:29:33 - INFO - [auth.py:114] - Issuing session tokens for user ID: 1
