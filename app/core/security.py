@@ -8,9 +8,8 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.core.config import settings
 from app.core.database import get_db_session
-from app.models.models import User
+from app.modules.users.models import User
 
-# HTTPBearer registers the Authorization Bearer header requirement in OpenAPI / Swagger UI
 security_scheme = HTTPBearer()
 
 

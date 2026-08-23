@@ -30,7 +30,7 @@ class Settings(BaseSettings):
     LOGGER_PATH: str = os.getenv("LOGGER_PATH", "logs/app.log")
 
     # Database
-    DATABASE_URL: Optional[str] = None  # Set in .env to override (e.g., sqlite+aiosqlite:///./trading_app.db)
+    DATABASE_URL: str = "sqlite+aiosqlite:///./trading_app.db"
     DB_HOST: str = "localhost"
     DB_PORT: int = 5432
     DB_USER: str = "postgres"

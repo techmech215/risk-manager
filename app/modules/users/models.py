@@ -18,11 +18,9 @@ class User(Base):
         String(15), unique=True, nullable=True
     )
 
-    # 1-to-1 with UserDetail
     user_detail: Mapped[Optional["UserDetail"]] = relationship(
         back_populates="user", uselist=False, cascade="all, delete-orphan"
     )
-    # 1-to-Many with UserAccountPermission
     account_permissions: Mapped[List["UserAccountPermission"]] = relationship(
         back_populates="user", cascade="all, delete-orphan"
     )
