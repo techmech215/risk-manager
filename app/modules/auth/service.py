@@ -7,7 +7,7 @@ from fastapi import HTTPException, status
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.core.config import settings
-from app.core.exceptions import InvalidOTPException, OTPExpiredException
+from app.core.exceptions import InvalidOTPException, OTPExpiredException, ResendOTPException
 from app.core.logging import logger
 from app.core.security import create_jwt_token, decode_jwt_token
 from app.integrations.otp.base import OTPService
@@ -28,6 +28,28 @@ class AuthService:
         user = await auth_repository.get_user_by_mobile(mobile, db)
         if not user:
             user = await auth_repository.register_user(mobile, db)
+        
+        otp_code = DEFAULT_OTP
+        
+        await self.otp_provider.send_otp(
+            phone=mobile,
+            otp=otp_code,
+        )
+        expires_at = datetime.now(timezone.utc) + timedelta(minutes=1)
+        await auth_repository.set_otp(
+            user_id=user.id,
+            otp_code=otp_code,
+            otp_expires_at=expires_at,
+            db=db,
+        )
+        
+        return user, otp_code
+    
+    async def resend_otp(self, mobile: str, db: AsyncSession) -> Tuple[User, str]:
+        user = await auth_repository.get_user_by_mobile(mobile, db)
+        if not user:
+            logger.warning(f"Invalid OTP resend request, mobile: {mobile}")
+            raise ResendOTPException()
         
         otp_code = DEFAULT_OTP
         

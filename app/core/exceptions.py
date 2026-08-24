@@ -2,10 +2,7 @@ from fastapi import Request, HTTPException, status
 from fastapi.responses import JSONResponse
 
 class ServiceException(Exception):
-    # def __init__(self, message: str, status_code: int = 400):
-    #     self.message = message
-    #     self.status_code = status_code
-    #     super().__init__(message)
+
     status_code = 400
     message = "Service error"
 
@@ -32,3 +29,7 @@ class InvalidOTPException(ServiceException):
 class OTPExpiredException(ServiceException):
     status_code = 400
     message = "OTP has expired"
+    
+class ResendOTPException(ServiceException):
+    status_code = 400
+    message = "Invalid Resend Request"

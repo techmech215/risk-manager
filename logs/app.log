@@ -144,3 +144,16 @@
 2026-08-24 18:12:35 - INFO - [router.py:15] - Fetching active broker profile for user: 10
 2026-08-24 18:20:56 - INFO - [router.py:15] - Fetching active broker profile for user: 10
 2026-08-24 18:25:37 - INFO - [router.py:15] - Fetching active broker profile for user: 10
+2026-08-24 18:47:37 - INFO - [router.py:44] - OTP request initiated for mobile: string
+2026-08-24 18:47:37 - WARNING - [service.py:51] - Invalid OTP resend request, mobile: string
+2026-08-24 18:47:46 - INFO - [router.py:32] - OTP request initiated for mobile: string
+2026-08-24 18:47:46 - INFO - [repository.py:24] - Auto-registering new user with mobile: string
+2026-08-24 18:47:46 - INFO - [repository.py:32] - Setting otp code: 1234
+2026-08-24 18:47:56 - INFO - [router.py:44] - OTP request initiated for mobile: string
+2026-08-24 18:47:56 - INFO - [repository.py:32] - Setting otp code: 1234
+2026-08-24 18:48:08 - INFO - [router.py:57] - OTP verification attempt for mobile: string
+2026-08-24 18:48:08 - INFO - [repository.py:53] - Validating otp code: string
+2026-08-24 18:48:08 - WARNING - [service.py:79] - Invalid OTP attempt for mobile: string
+2026-08-24 18:48:15 - INFO - [router.py:57] - OTP verification attempt for mobile: string
+2026-08-24 18:48:15 - INFO - [repository.py:53] - Validating otp code: 1234
+2026-08-24 18:48:15 - INFO - [repository.py:68] - Cleaning otp code
