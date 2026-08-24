@@ -9,7 +9,6 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from app.core.config import settings
 from app.core.logging import logger
 from app.core.security import create_jwt_token, decode_jwt_token
-from app.integrations.zerodha import zerodha_broker
 from app.modules.auth.repository import auth_repository
 from app.modules.users.models import User
 
@@ -74,12 +73,5 @@ class AuthService:
         new_access = create_jwt_token(str(user.id), access_expires, "access")
         new_refresh = create_jwt_token(str(user.id), refresh_expires, "refresh")
         return new_access, new_refresh
-
-    def get_login_url(self) -> str:
-        return zerodha_broker.generate_login_url()
-
-    def generate_broker_session(self, request_token: str) -> Dict[str, Any]:
-        return zerodha_broker.authenticate(request_token)
-
 
 auth_service = AuthService()
