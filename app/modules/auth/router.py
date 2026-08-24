@@ -68,30 +68,31 @@ async def refresh_tokens(
     )
 
 
-@router.get("/me", response_model=UserRead)
-async def get_current_user_profile(
-    current_user: User = Depends(get_current_user),
-) -> Any:
-    return current_user
 
 
-@router.get("/login-url", summary="Get Broker OAuth Login URL")
-def get_login_url():
-    return {"login_url": auth_service.get_login_url()}
+# @router.get("/login-url", summary="Get Broker OAuth Login URL")
+# def get_login_url():
+#     return {"login_url": auth_service.get_login_url()}
 
 
-@router.get("/callback", summary="Broker OAuth Callback Redirect")
-def broker_callback(
-    status_param: Optional[str] = Query(None, alias="status"),
-    request_token: Optional[str] = Query(None),
-):
-    if status_param == "success" and request_token:
-        data = auth_service.generate_broker_session(request_token)
-        return {"status": "Success", "data": data}
-    raise HTTPException(status_code=400, detail="OAuth failure")
+# @router.get("/callback", summary="Broker OAuth Callback Redirect")
+# def broker_callback(
+#     status_param: Optional[str] = Query(None, alias="status"),
+#     request_token: Optional[str] = Query(None),
+# ):
+#     if status_param == "success" and request_token:
+#         data = auth_service.generate_broker_session(request_token)
+#         return {"status": "Success", "data": data}
+#     raise HTTPException(status_code=400, detail="OAuth failure")
 
 
-@router.post("/generate-session", summary="Generate Broker Session Token")
-def generate_session(payload: BrokerTokenRequest):
-    data = auth_service.generate_broker_session(payload.request_token)
-    return {"status": "Success", "data": data}
+# @router.get("/me", response_model=UserRead)
+# async def get_current_user_profile(
+#     current_user: User = Depends(get_current_user),
+# ) -> Any:
+#     return current_user
+
+# @router.post("/generate-session", summary="Generate Broker Session Token")
+# def generate_session(payload: BrokerTokenRequest):
+#     data = auth_service.generate_broker_session(payload.request_token)
+#     return {"status": "Success", "data": data}

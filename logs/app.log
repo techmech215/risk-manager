@@ -68,3 +68,79 @@
 2026-08-24 01:03:38 - INFO - [router.py:32] - OTP request initiated for mobile: 7771112221
 2026-08-24 01:03:38 - INFO - [repository.py:23] - Auto-registering new user with mobile: 7771112221
 2026-08-24 01:03:42 - INFO - [router.py:32] - OTP request initiated for mobile: 7771112221
+2026-08-24 12:08:13 - INFO - [router.py:32] - OTP request initiated for mobile: 917771112221
+2026-08-24 12:08:20 - INFO - [router.py:32] - OTP request initiated for mobile: 917771112221
+2026-08-24 12:21:17 - INFO - [router.py:32] - OTP request initiated for mobile: 7771112221
+2026-08-24 12:40:16 - INFO - [router.py:32] - OTP request initiated for mobile: string
+2026-08-24 12:40:24 - INFO - [router.py:32] - OTP request initiated for mobile: string
+2026-08-24 12:40:30 - INFO - [router.py:32] - OTP request initiated for mobile: 123123
+2026-08-24 12:40:30 - INFO - [repository.py:23] - Auto-registering new user with mobile: 123123
+2026-08-24 14:16:27 - INFO - [router.py:32] - OTP request initiated for mobile: string
+2026-08-24 14:23:16 - INFO - [router.py:32] - OTP request initiated for mobile: 9998887770
+2026-08-24 14:23:16 - INFO - [router.py:32] - OTP request initiated for mobile: 1112223334
+2026-08-24 14:23:16 - INFO - [repository.py:23] - Auto-registering new user with mobile: 1112223334
+2026-08-24 14:23:16 - INFO - [router.py:45] - OTP verification attempt for mobile: 1112223334
+2026-08-24 15:35:29 - INFO - [router.py:32] - OTP request initiated for mobile: string11
+2026-08-24 15:35:29 - INFO - [repository.py:23] - Auto-registering new user with mobile: string11
+2026-08-24 15:43:16 - INFO - [router.py:32] - OTP request initiated for mobile: string111
+2026-08-24 15:43:16 - INFO - [repository.py:23] - Auto-registering new user with mobile: string111
+2026-08-24 16:07:54 - INFO - [router.py:32] - OTP request initiated for mobile: stri2323ng
+2026-08-24 16:07:54 - INFO - [repository.py:23] - Auto-registering new user with mobile: stri2323ng
+2026-08-24 16:13:19 - INFO - [router.py:32] - OTP request initiated for mobile: Hello
+2026-08-24 16:13:19 - INFO - [repository.py:24] - Auto-registering new user with mobile: Hello
+2026-08-24 16:34:40 - INFO - [router.py:32] - OTP request initiated for mobile: Hello
+2026-08-24 16:34:40 - INFO - [repository.py:32] - Setting otp code: 1234
+2026-08-24 16:35:16 - INFO - [router.py:45] - OTP verification attempt for mobile: Hello
+2026-08-24 16:35:16 - INFO - [repository.py:53] - Validating otp code: 1233
+2026-08-24 16:35:27 - INFO - [router.py:45] - OTP verification attempt for mobile: Hello
+2026-08-24 16:35:27 - INFO - [repository.py:53] - Validating otp code: 1234
+2026-08-24 16:57:35 - INFO - [router.py:32] - OTP request initiated for mobile: 12333
+2026-08-24 16:57:35 - INFO - [repository.py:24] - Auto-registering new user with mobile: 12333
+2026-08-24 16:57:35 - INFO - [repository.py:32] - Setting otp code: 1234
+2026-08-24 16:57:48 - INFO - [router.py:45] - OTP verification attempt for mobile: 12333
+2026-08-24 16:57:48 - INFO - [repository.py:53] - Validating otp code: 1233
+2026-08-24 16:58:35 - INFO - [router.py:45] - OTP verification attempt for mobile: 12333
+2026-08-24 16:58:35 - INFO - [repository.py:53] - Validating otp code: 1234
+2026-08-24 16:58:35 - INFO - [repository.py:68] - Cleaning otp code
+2026-08-24 16:58:59 - INFO - [router.py:45] - OTP verification attempt for mobile: 12333
+2026-08-24 16:58:59 - INFO - [repository.py:53] - Validating otp code: 124
+2026-08-24 17:03:26 - INFO - [router.py:45] - OTP verification attempt for mobile: 12333
+2026-08-24 17:03:26 - INFO - [repository.py:53] - Validating otp code: 124
+2026-08-24 17:06:42 - INFO - [router.py:45] - OTP verification attempt for mobile: 12333
+2026-08-24 17:06:42 - INFO - [repository.py:53] - Validating otp code: 124
+2026-08-24 17:53:34 - INFO - [router.py:45] - OTP verification attempt for mobile: 12333
+2026-08-24 17:53:34 - INFO - [repository.py:53] - Validating otp code: 124
+2026-08-24 17:57:56 - INFO - [router.py:45] - OTP verification attempt for mobile: 12333
+2026-08-24 17:57:56 - INFO - [repository.py:53] - Validating otp code: 124
+2026-08-24 17:59:03 - INFO - [router.py:32] - OTP request initiated for mobile: 1234
+2026-08-24 17:59:03 - INFO - [repository.py:24] - Auto-registering new user with mobile: 1234
+2026-08-24 17:59:03 - INFO - [repository.py:32] - Setting otp code: 1234
+2026-08-24 17:59:17 - INFO - [router.py:32] - OTP request initiated for mobile: 1234
+2026-08-24 17:59:17 - INFO - [repository.py:32] - Setting otp code: 1234
+2026-08-24 17:59:32 - INFO - [router.py:32] - OTP request initiated for mobile: 1234
+2026-08-24 17:59:32 - INFO - [repository.py:32] - Setting otp code: 1234
+2026-08-24 17:59:57 - INFO - [router.py:45] - OTP verification attempt for mobile: 1234
+2026-08-24 17:59:57 - INFO - [repository.py:53] - Validating otp code: 124
+2026-08-24 18:00:03 - INFO - [router.py:45] - OTP verification attempt for mobile: 1234
+2026-08-24 18:00:03 - INFO - [repository.py:53] - Validating otp code: 1234
+2026-08-24 18:00:03 - INFO - [repository.py:68] - Cleaning otp code
+2026-08-24 18:00:40 - INFO - [router.py:32] - OTP request initiated for mobile: 1234
+2026-08-24 18:00:40 - INFO - [repository.py:32] - Setting otp code: 1234
+2026-08-24 18:01:53 - INFO - [router.py:45] - OTP verification attempt for mobile: 1234
+2026-08-24 18:01:53 - INFO - [repository.py:53] - Validating otp code: 1234
+2026-08-24 18:03:38 - INFO - [router.py:45] - OTP verification attempt for mobile: 1234
+2026-08-24 18:03:38 - INFO - [repository.py:53] - Validating otp code: 1234
+2026-08-24 18:03:38 - WARNING - [service.py:65] - Expired OTP attempt for mobile: 1234
+2026-08-24 18:03:47 - INFO - [router.py:32] - OTP request initiated for mobile: 1234
+2026-08-24 18:03:47 - INFO - [repository.py:32] - Setting otp code: 1234
+2026-08-24 18:03:51 - INFO - [router.py:45] - OTP verification attempt for mobile: 1234
+2026-08-24 18:03:51 - INFO - [repository.py:53] - Validating otp code: 1234
+2026-08-24 18:03:51 - INFO - [repository.py:68] - Cleaning otp code
+2026-08-24 18:11:41 - INFO - [router.py:32] - OTP request initiated for mobile: 1234
+2026-08-24 18:11:41 - INFO - [repository.py:32] - Setting otp code: 1234
+2026-08-24 18:11:49 - INFO - [router.py:45] - OTP verification attempt for mobile: 1234
+2026-08-24 18:11:49 - INFO - [repository.py:53] - Validating otp code: 1234
+2026-08-24 18:11:49 - INFO - [repository.py:68] - Cleaning otp code
+2026-08-24 18:12:35 - INFO - [router.py:15] - Fetching active broker profile for user: 10
+2026-08-24 18:20:56 - INFO - [router.py:15] - Fetching active broker profile for user: 10
+2026-08-24 18:25:37 - INFO - [router.py:15] - Fetching active broker profile for user: 10

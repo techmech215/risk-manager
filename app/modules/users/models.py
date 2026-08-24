@@ -1,7 +1,7 @@
 from datetime import date, datetime
 from typing import List, Optional
 import uuid
-from sqlalchemy import Date, DateTime, ForeignKey, Integer, Numeric, String, UUID, func
+from sqlalchemy import Date, DateTime, ForeignKey, Integer, Numeric, String, UUID, Text, func
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 from app.core.database import Base
 
@@ -16,6 +16,16 @@ class User(Base):
     )
     mobile: Mapped[Optional[str]] = mapped_column(
         String(15), unique=True, nullable=True
+    )
+    otp_code: Mapped[Optional[str]] = mapped_column(
+        String(10), nullable=True
+    )
+    otp_expires_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), nullable=True
+    )
+    public_key: Mapped[str | None] = mapped_column(
+        Text,
+        nullable=True,
     )
 
     user_detail: Mapped[Optional["UserDetail"]] = relationship(

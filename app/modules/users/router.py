@@ -14,7 +14,7 @@ router = APIRouter(prefix="/user", tags=["User Profile"])
 def get_profile(current_user: User = Depends(get_current_user)):
     logger.info(f"Fetching active broker profile for user: {current_user.id}")
     try:
-        data = user_service.get_broker_profile()
+        data = user_service.get_user_profile()
         return {"status": "Success", "data": data}
     except Exception as e:
         logger.error(f"Failed to retrieve profile: {str(e)}")
