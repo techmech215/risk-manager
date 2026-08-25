@@ -1,13 +1,26 @@
-version: '3.8'
-
 services:
   web:
-    build: .
+    build:
+      context: .
+      dockerfile: Dockerfile
+
     container_name: risk_manager_web
+
     ports:
       - "8000:8000"
+      - "6379:6379"
+
     env_file:
-      - .env.example
+      - path: .env
+        required: false
+      - path: .env.example
+        required: false
+
     volumes:
       - .:/app
-    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+
+    command: >
+      sh -c "redis-server --daemonize yes &&
+             sleep 1 &&
+             redis-cli ping &&
+             exec uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload"

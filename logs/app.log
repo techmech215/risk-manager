@@ -170,3 +170,12 @@
 2026-08-25 13:10:58 - INFO - [router.py:57] - OTP verification attempt for mobile: string
 2026-08-25 13:10:58 - INFO - [repository.py:53] - Validating otp code: 1234
 2026-08-25 13:10:58 - INFO - [repository.py:68] - Cleaning otp code
+2026-08-25 10:23:10 - INFO - [auth_router.py:32] - OTP request initiated for mobile: string
+2026-08-25 10:23:10 - INFO - [repository.py:32] - Setting otp code: 1234
+2026-08-25 10:23:17 - INFO - [auth_router.py:44] - OTP request initiated for mobile: string
+2026-08-25 10:23:17 - INFO - [repository.py:32] - Setting otp code: 1234
+2026-08-25 10:23:22 - INFO - [auth_router.py:44] - OTP request initiated for mobile: string
+2026-08-25 10:23:22 - INFO - [repository.py:32] - Setting otp code: 1234
+2026-08-25 10:23:29 - INFO - [auth_router.py:57] - OTP verification attempt for mobile: string
+2026-08-25 10:23:29 - INFO - [repository.py:53] - Validating otp code: string
+2026-08-25 10:23:29 - WARNING - [service.py:79] - Invalid OTP attempt for mobile: string

@@ -66,4 +66,64 @@ project/
 ├── Dockerfile                     # Containerization instructions for production
 ├── docker-compose.yml             # Local multi-container development orchestration
 └── .env.example                   # Template for required environment variables
-"""
+```
+
+---
+
+## 🐳 Running with Docker
+
+### Prerequisites
+- [Docker](https://docs.docker.com/get-docker/) installed.
+- [Docker Compose](https://docs.docker.com/compose/install/) (included with Docker Desktop).
+
+### 1. Environment Configuration
+Copy `.env.example` to `.env` and adjust settings as needed:
+```bash
+cp .env.example .env
+```
+
+### 2. Development Setup (with Docker Compose & Hot Reloading)
+To build and start the service with live hot reloading enabled:
+```bash
+docker compose up --build
+```
+The FastAPI application will be accessible at:
+- **API Root**: [http://localhost:8000/](http://localhost:8000/)
+- **Interactive Swagger Docs**: [http://localhost:8000/docs](http://localhost:8000/docs)
+- **ReDoc UI**: [http://localhost:8000/redoc](http://localhost:8000/redoc)
+
+To run in detached mode (background):
+```bash
+docker compose up -d
+```
+
+To stop the containers:
+```bash
+docker compose down
+```
+
+### 3. Running Standalone Docker Container
+To build the Docker image:
+```bash
+docker build -t risk-manager .
+```
+
+To run the container:
+```bash
+docker run -d \
+  --name risk_manager_app \
+  -p 8000:8000 \
+  --env-file .env \
+  risk-manager
+```
+
+### 4. Running Migrations & Tests inside Container
+Run database migrations:
+```bash
+docker compose exec web alembic upgrade head
+```
+
+Run test suite:
+```bash
+docker compose exec web pytest
+```
