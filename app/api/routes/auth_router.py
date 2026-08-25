@@ -18,7 +18,7 @@ from app.modules.auth.schemas import (
     VerifyOtpRequest,
 )
 from app.modules.auth.service import DEFAULT_OTP, auth_service
-from app.modules.users.models import User
+from app.models.user_models import User
 
 router = APIRouter(prefix="/auth", tags=["Authentication"])
 

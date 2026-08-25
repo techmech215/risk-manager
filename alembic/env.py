@@ -15,7 +15,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 # Import app configuration and models
 from app.core.config import settings
 from app.core.database import Base
-import app.modules.users.models  # noqa: F401
+import app.models.user_models  # noqa: F401
 
 # Alembic Config object
 config = context.config

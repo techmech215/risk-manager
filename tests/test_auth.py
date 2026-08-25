@@ -1,7 +1,7 @@
 import os
 import pytest
 from app.core.config import settings
-from app.modules.users.models import User
+from app.models.user_models import User
 
 pytestmark = pytest.mark.asyncio
 

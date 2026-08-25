@@ -6,7 +6,7 @@ from typing import Optional
 from sqlalchemy import select, update
 from sqlalchemy.ext.asyncio import AsyncSession
 from app.core.logging import logger
-from app.modules.users.models import User
+from app.models.user_models import User
 
 
 class AuthRepository:

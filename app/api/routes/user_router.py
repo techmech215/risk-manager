@@ -4,7 +4,7 @@ User API endpoints router.
 from fastapi import APIRouter, Depends, HTTPException
 from app.core.logging import logger
 from app.core.security import get_current_user
-from app.modules.users.models import User
+from app.models.user_models import User
 from app.modules.users.service import user_service
 
 router = APIRouter(prefix="/user", tags=["User Profile"])

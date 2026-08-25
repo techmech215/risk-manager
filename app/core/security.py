@@ -8,7 +8,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.core.config import settings
 from app.core.database import get_db_session
-from app.modules.users.models import User
+from app.models.user_models import User
 
 security_scheme = HTTPBearer()
 

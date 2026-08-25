@@ -13,7 +13,7 @@ from app.core.security import create_jwt_token, decode_jwt_token
 from app.integrations.otp.base import OTPService
 from app.integrations.otp.twilio_otp_service import TwilioOTPService
 from app.modules.auth.repository import auth_repository
-from app.modules.users.models import User
+from app.models.user_models import User
 from app.core.util.date_util import ensure_utc
 
 DEFAULT_OTP = "1234"

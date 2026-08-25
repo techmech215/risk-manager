@@ -4,7 +4,7 @@ User database repository module.
 from typing import Any, Dict, Optional
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
-from app.modules.users.models import User
+from app.models.user_models import User
 
 
 class UserRepository:
